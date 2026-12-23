@@ -1,0 +1,371 @@
+* {
+  box-sizing: border-box;
+}
+html {
+  font-size: 62.5%;
+}
+body {
+  font-size: 1.6rem;
+  font-family: "Geist", sans-serif;
+  background-color: #121211;
+  color: white;
+}
+/* ================================================Code chung========================================== */
+a {
+  text-decoration: none;
+}
+.main-content {
+  width: 1270px;
+  max-width: calc(100% - 40px);
+  margin-left: auto;
+  margin-right: auto;
+}
+.btn {
+  background-color: var(--heading-color);
+  color: #181816;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.btn:hover {
+  background-color: #bebbb6;
+}
+.desc {
+  color: var(--font-color);
+  line-height: 28px;
+}
+
+.fa-arrow-right-to-bracket {
+  transform: rotate(90deg);
+}
+
+.heading {
+  color: var(--heading-color);
+  font-size: 3.6rem;
+  font-weight: 700;
+}
+.heading-lv2 {
+  font-size: 2rem;
+  color: var(--heading-color);
+  line-height: 24px;
+  font-weight: 600;
+}
+/* =================================================BIẾN================================================ */
+:root {
+  --font-color: #a3a19a;
+  --bg-color: #edeae3;
+  --heading-color: #f5f3ee;
+  --icon-color: #282726;
+}
+/* =================================================Header============================================== */
+
+.header .navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 72px;
+  padding: 16px 20px;
+}
+.header .navigation .logo {
+  display: flex;
+  align-items: center;
+}
+.header .navigation .nav-bar {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+.navigation .logo .logo-img {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background-color: var(--bg-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.logo .logo-img .fa-gem {
+  font-size: 2rem;
+  color: rgb(24, 24, 22);
+}
+
+.navigation .logo .logo-brand {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 28px;
+  margin-left: 8px;
+  color: var(--heading-color);
+}
+.navigation .nav-bar .nav a {
+  color: var(--font-color);
+  font-size: 1.6rem;
+}
+.navigation .nav-bar .nav a:hover {
+  color: var(--heading-color);
+}
+.navigation .nav-bar .btn-get {
+  font-weight: 500;
+  color: #181816;
+  width: 150px;
+  height: 40px;
+  border-radius: 8px;
+}
+/* =======================================================Hero=================================================== */
+.main .hero {
+  padding-top: 100px;
+  text-align: center;
+}
+.main .hero .heading {
+  color: var(--heading-color);
+  font-size: 7.2rem;
+  font-weight: 700;
+  max-width: 900px;
+  margin: 0 auto;
+}
+.main .hero .desc {
+  font-size: 2rem;
+  margin: 0 auto;
+  width: 675px;
+  margin-top: 20px;
+}
+.main .hero .btn-install {
+  width: 263px;
+  height: 56px;
+  border-radius: 12px;
+  color: #181816;
+  font-weight: 600;
+  font-size: 1.6rem;
+  margin: 0 auto;
+  margin-top: 30px;
+}
+.main .hero .btn-install .fa-arrow-right-to-bracket {
+  transform: rotate(90deg);
+  margin-right: 5px;
+}
+.main .hero .thumb {
+  width: 80%;
+  margin-top: 60px;
+}
+/* =================================================Screenshot===================================================== */
+.main .screenshot {
+  padding-top: 150px;
+}
+.main .screenshot .heading {
+  text-align: center;
+}
+.screenshot .screen-items {
+  margin-top: 100px;
+  display: flex;
+  width: 100%;
+}
+.screenshot .screen-items .item {
+  width: 33%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+}
+.screen-items .item .icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
+  background-color: var(--icon-color);
+  color: var(--bg-color);
+  font-size: 3rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.screen-items .item .desc {
+  font-size: 1.6rem;
+  line-height: 2.4rem;
+  max-width: 347px;
+  text-align: center;
+}
+/* ===============================================Pricing======================================================== */
+.main .pricing {
+  padding-top: 150px;
+}
+.main .pricing .heading {
+  text-align: center;
+}
+.main .pricing .features {
+  margin-top: 80px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+.pricing .features .feat {
+  width: 390px;
+  height: 400px;
+  padding: 32px;
+  border-radius: 20px;
+}
+.pricing .features .feat.free {
+  background-color: #20201e;
+}
+.features .feat .heading-lv2 {
+  font-size: 2.4rem;
+  color: var(--heading-color);
+  font-weight: 600;
+  line-height: 24px;
+}
+
+.features .feat .desc {
+  font-size: 1.6rem;
+  line-height: 24px;
+  color: var(--font-color);
+  margin-top: 15px;
+}
+.features .feat .desc:nth-of-type(2) {
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+.features .feat .desc .bold {
+  color: var(--bg-color);
+  font-weight: 700;
+  font-size: 3rem;
+}
+.features .feat .info {
+  font-size: 1.6rem;
+  color: var(--bg-color);
+}
+.fa-check {
+  margin-right: 10px;
+}
+.features .feat .info-s {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.pricing .features .feat.pro {
+  border: 1px solid var(--bg-color);
+  background-color: #282826;
+}
+.pricing .features .feat .btn-install {
+  width: 330px;
+  height: 50px;
+  border-radius: 10px;
+  margin-top: 30px;
+  margin-left: auto;
+  margin-right: auto;
+  font-weight: 700;
+  color: var(--heading-color);
+  background-color: #20201e;
+  border: 1px solid #484847;
+}
+.pricing .features .feat .btn-install:hover {
+  border: 1px solid #6b6b6a;
+}
+.features .feat.pro {
+  display: flex;
+  flex-direction: column;
+}
+.features .feat.pro .head-pro {
+  display: flex;
+  justify-content: space-between;
+}
+.feat.pro .head-pro .popular {
+  width: 74px;
+  height: 28px;
+  border-radius: 10px;
+  background-color: var(--bg-color);
+  color: var(--icon-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.4rem;
+  font-weight: 500;
+}
+.features .feat.pro .btn-pro {
+  width: 330px;
+  height: 50px;
+  border-radius: 10px;
+  margin-top: 30px;
+  margin-left: auto;
+  margin-right: auto;
+  font-weight: 700;
+  color: #20201e;
+  background-color: var(--heading-color);
+}
+.features .feat.pro .btn-pro:hover {
+  background-color: #d4d3cf;
+}
+/* ======================================================Footer================================================== */
+.hr {
+  margin-top: 100px;
+  border: none;
+  width: 100%;
+  height: 1px;
+  background-color: #444444;
+}
+.main-content1 {
+  width: 1070px;
+  max-width: calc(100% - 40px);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.footer {
+  padding-top: 30px;
+}
+.footer .main-content1 {
+  display: flex;
+  justify-content: space-between;
+}
+.footer .footer-left .logo {
+  display: flex;
+  align-items: center;
+}
+.footer-left .logo .logo-img {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background-color: var(--bg-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.logo .logo-img .fa-gem {
+  font-size: 2rem;
+  color: rgb(24, 24, 22);
+}
+.logo .logo-brand {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 28px;
+  margin-left: 8px;
+  color: var(--heading-color);
+}
+.footer-left .desc {
+  margin-top: 10px;
+  margin-bottom: 12px;
+}
+
+.footer-left .product a .medal {
+  width: 250px;
+  height: 50px;
+}
+.footer-left .product .product-info {
+  display: flex;
+  flex-direction: column;
+}
+.footer .footer-right {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.footer .footer-right .heading-lv2 {
+  font-size: 1.4rem;
+}
+.footer .footer-right .desc a {
+  color: var(--font-color);
+  font-size: 1.4rem;
+  margin-top: 25px;
+}
+.footer .footer-right .desc a:hover {
+  color: var(--heading-color);
+}
